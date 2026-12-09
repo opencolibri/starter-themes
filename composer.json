@@ -19,7 +19,7 @@
         "php": ">=8.3",
         "opencolibri/starter-core": "self.version",
         "nikic/php-parser": "^5.0",
-        "castor-php/docker": "^0.11"
+        "castor-php/docker": "^0.12"
     },
     "autoload": {
         "psr-4": {
