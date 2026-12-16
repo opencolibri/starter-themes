@@ -24,6 +24,10 @@ $field-border: #8A7570;
 $heading: #F4ECE1;
 $text: #D9CCC2;
 $text-muted: #AE9E93;
+// Disabled fields: a raised fill, a faint outline and muted type, apart from the editable ones.
+$field-disabled-bg: $surface-raised;
+$field-disabled-border: $line;
+$field-disabled-text: $text-muted;
 
 // A lifted bordeaux fills the calls to action (cream on it: 8.3:1); as text, bordeaux turns rosé (8.7:1 on the page).
 $accent: #8E2539;

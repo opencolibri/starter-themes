@@ -22,6 +22,10 @@ $field-border: $line-strong;
 $heading: #24161A;
 $text: #4A3C3C;
 $text-muted: #77675F;
+// Disabled fields: a raised fill, a faint outline and muted type, apart from the editable ones.
+$field-disabled-bg: $surface-raised;
+$field-disabled-border: $line;
+$field-disabled-text: $text-muted;
 
 // Bordeaux fills the calls to action; as text, it is the same bordeaux.
 $accent: $wine;

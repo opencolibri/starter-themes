@@ -30,6 +30,14 @@
     color: $text-muted;
     opacity: 1;
   }
+
+  // Disabled fields (a free gift quantity in the cart...) lose their outline and step back from the editable ones.
+  &:disabled {
+    border-color: $field-disabled-border;
+    background-color: $field-disabled-bg;
+    color: $field-disabled-text;
+    cursor: not-allowed;
+  }
 }
 
 .form-check-input {
